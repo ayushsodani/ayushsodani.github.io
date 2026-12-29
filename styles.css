@@ -51,3 +51,4 @@ figure{margin:0;background:var(--panel);min-width:0}figcaption{padding:13px 18px
 .btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.1)}.btn:active{transform:scale(.97)}
 .links a{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;transition:background-size .25s}.links a:hover{background-size:100% 1px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.headshot{display:block;margin:0 auto 24px;width:160px;height:160px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
